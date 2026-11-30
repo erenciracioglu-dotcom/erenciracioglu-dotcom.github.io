@@ -1,5 +1,12 @@
 [
   {
+    "repo": "ajan-dunyasi",
+    "title": "Agent World",
+    "tags": ["sim"],
+    "en": "An LLM Game of Life: a grid world whose agents are played by a small local decision model (Liquid d1-2B). They learn a hidden poison rule from experience and pass it on to their children; memory doubles the population, evolution tunes their trust in the model, and tribes settle on the hills. Includes an open-ended decision benchmark.",
+    "tr": "LLM'li bir Game of Life: ajanlarını küçük bir yerel karar modelinin (Liquid d1-2B) oynadığı bir ızgara dünya. Gizli zehir kuralını tecrübeyle öğrenip yavrularına aktarıyorlar; hafıza nüfusu ikiye katlıyor, evrim modele güvenlerini ayarlıyor, tepelere kabileler yerleşiyor. Tavansız bir karar sınavı da içinde."
+  },
+  {
     "repo": "hyperpong",
     "title": "HYPERPONG",
     "tags": ["game"],
