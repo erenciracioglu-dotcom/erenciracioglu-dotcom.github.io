@@ -1,5 +1,12 @@
 [
   {
+    "repo": "cymatica",
+    "title": "CYMATICA",
+    "tags": ["music", "art"],
+    "en": "Make music by placing glowing crystals around instrument hearts: each heart sends out a ring, distance becomes time and height becomes pitch, while GPU sand settles into the patterns of the notes you hear. Scenes and Song Mode, WAV, stem, MIDI and video export, makam tuning and a multitouch perform mode.",
+    "tr": "Enstrüman kalplerinin etrafına parlayan kristaller koyarak müzik yap: her kalp bir halka gönderir, mesafe zamana ve yükseklik perdeye dönüşür, GPU kumu da duyduğun notaların desenlerini çizer. Sahneler ve şarkı modu, WAV, stem, MIDI ve video dışa aktarımı, makam akordu ve çok parmaklı performans modu."
+  },
+  {
     "repo": "ajan-dunyasi",
     "title": "Agent World",
     "tags": ["sim"],
