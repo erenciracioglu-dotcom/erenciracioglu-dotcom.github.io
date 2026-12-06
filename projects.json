@@ -1,5 +1,12 @@
 [
   {
+    "repo": "shattered-halo",
+    "title": "Shattered Halo",
+    "tags": ["game"],
+    "en": "A fast 3D hack-and-slash in a floating arena: read the red floor, dash through the strike, parry magenta orbs and execute anything that staggers. Charged heavies, a dash-slash, elites and a three-phase boss, with a metal soundtrack that follows the fight; plays with keyboard and mouse or a gamepad.",
+    "tr": "Havada asılı bir arenada hızlı bir 3D hack-and-slash: kırmızı zemini oku, darbenin içinden dash at, macenta küreleri geri savur ve sendeleyen her düşmanı infaz et. Şarjlı ağır vuruş, dash kesişi, elit düşmanlar ve üç fazlı bir boss; dövüşe göre değişen metal müzikle klavye-fare ya da gamepad ile oynanır."
+  },
+  {
     "repo": "cymatica",
     "title": "CYMATICA",
     "tags": ["music", "art"],
