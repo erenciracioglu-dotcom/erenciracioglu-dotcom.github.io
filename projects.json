@@ -1,5 +1,12 @@
 [
   {
+    "repo": "hypersynth-4d",
+    "title": "HyperSynth 4D",
+    "tags": ["music", "art", "4d"],
+    "en": "A cosmic instrument played with sound and light: glowing pads and keys play deep-space chords, cyberpunk bass, crystal bells and drums, and every note bends, bursts or ripples one of four raymarched worlds. Let them dance to your microphone or a song, lean back with three self-playing atmospheres, and record a clip.",
+    "tr": "Sesle ve ışıkla oynanan kozmik enstrüman: ışıklı pedler ve tuşlar derin uzay akorları, siberpunk bas, kristal çanlar ve ritimler çalar; her nota dört dünyadan birini büker, patlatır ya da dalgalandırır. Mikrofonuna ya da bir şarkıya göre dans ettir, kendi kendine çalan üç atmosferle arkana yaslan, klibini kaydet."
+  },
+  {
     "repo": "shattered-halo",
     "title": "Shattered Halo",
     "tags": ["game"],
