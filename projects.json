@@ -1,5 +1,12 @@
 [
   {
+    "repo": "lokum-lk8",
+    "title": "LOKUM LK-8",
+    "tags": ["game", "tool"],
+    "en": "The legendary 90s handheld that never existed: a fantasy console with four built-in games (space shooter, platformer, boss fights, box puzzle). Turn the key and the back cover opens into a studio where you paint sprites, lay out levels, compose 8-bit tunes and bend the rules, then save your game as a cartridge picture a friend can drop on the console to play.",
+    "tr": "Hiç var olmamış efsane 90'lar el konsolu: içinde dört hazır oyun olan bir fantasy console (uzay nişancı, platform, boss savaşı, kutu bulmacası). Anahtarı çevir, arka kapak stüdyoya açılsın: piksel boya, harita diz, 8-bit müzik bestele, kuralları değiştir; oyununu kartuş resmi olarak kaydet, arkadaşın resmi konsola bırakıp oynasın."
+  },
+  {
     "repo": "hypersynth-4d",
     "title": "HyperSynth 4D",
     "tags": ["music", "art", "4d"],
