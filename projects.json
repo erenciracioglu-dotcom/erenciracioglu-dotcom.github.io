@@ -1,5 +1,12 @@
 [
   {
+    "repo": "cymatica-hypersynth",
+    "title": "CYMATICA × HyperSynth",
+    "tags": ["music", "art"],
+    "en": "A mashup of CYMATICA and HyperSynth: build a song with crystals and glowing sand, then step into 3D Cinema and play HyperSynth's worlds over it. Every note follows your song's key, scale and tempo, and HyperSynth's own backing tracks pause the song and hand it back on the same beat.",
+    "tr": "CYMATICA ile HyperSynth'in birleşimi: şarkını kristaller ve parlayan kumla kur, sonra 3B Sinema'ya geçip HyperSynth'in dünyalarını o şarkının üstüne çal. Her nota şarkının gamını ve temposunu izler; HyperSynth'in kendi eşlikleri şarkıyı durdurur, dönünce aynı vuruştan devam ettirir."
+  },
+  {
     "repo": "lokum-lk8",
     "title": "LOKUM LK-8",
     "tags": ["game", "tool"],
