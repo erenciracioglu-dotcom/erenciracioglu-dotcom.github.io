@@ -65,6 +65,13 @@
     font-size: clamp(36px, 6vw, 64px); line-height: 1.04; margin: 0 0 14px; max-width: 16ch;
   }
   .lede { color: var(--muted); font-size: 18px; max-width: 58ch; margin: 0; }
+  .social {
+    display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 6px 14px 6px 12px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+    font-size: 14px; font-weight: 600; text-decoration: none; transition: border-color .15s, color .15s;
+  }
+  .social:hover { border-color: var(--accent); color: var(--accent); }
+  .social svg { width: 15px; height: 15px; display: block; }
 
   .filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 28px; }
   .filters button {
@@ -171,6 +178,10 @@
   </div>
   <h1 data-i18n="title">Small worlds that run in your browser</h1>
   <p class="lede" data-i18n="lede">Games, instruments, simulations and toys. Each one opens straight in the browser, nothing to install.</p>
+  <a class="social" href="https://x.com/erenciracioglu" target="_blank" rel="noopener" aria-label="X (Twitter): @erenciracioglu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    @erenciracioglu
+  </a>
 </header>
 
 <main class="wrap">
