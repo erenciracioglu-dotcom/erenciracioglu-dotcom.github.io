@@ -215,5 +215,12 @@
     "tags": ["sim", "tool"],
     "en": "How much faster would you type on another keyboard layout? A model learned from 346 real typists times every keystroke at your speed and races two layouts with animated hands: Turkish Q, F and E, QWERTY, Dvorak, Colemak, your own drag-and-drop layout, and six faster layouts found with the model.",
     "tr": "Başka bir klavye düzeninde ne kadar hızlı yazardın? 346 kişinin gerçek yazma verisinden öğrenilmiş bir model her tuş vuruşunu senin hızında zamanlıyor ve iki düzeni hareketli ellerle yarıştırıyor: Türkçe Q, F ve E, QWERTY, Dvorak, Colemak, sürükleyip bıraktığın kendi düzenin ve modelle bulunan altı daha hızlı düzen."
+  },
+  {
+    "repo": "full-house-of-pain",
+    "title": "Full House of Pain",
+    "tags": ["game"],
+    "en": "A card roguelike in a cartoon boxing ring. Line up moves that climb in weight, stack poker routes like Full House and Royal Flush, then watch every hit land. Seven fighters, sixteen rivals, seven modes including Tag Team and a puzzle lab. Plays in Turkish or English.",
+    "tr": "Çizgi film boks ringinde bir kart roguelike'ı (Türkçe adıyla Tam Tekmil Dayak). Ağırlığı giderek artan hamleleri diz, Ful ve Floş Royal gibi poker ellerini üst üste koy, sonra her vuruşun inişini izle. Yedi dövüşçü, on altı rakip, Tag Takımı ve bulmaca laboratuvarı dahil yedi mod. Türkçe ya da İngilizce oynanır."
   }
 ]
