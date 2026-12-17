@@ -73,7 +73,14 @@
   .social:hover { border-color: var(--accent); color: var(--accent); }
   .social svg { width: 15px; height: 15px; display: block; }
 
-  .filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 28px; }
+  .toolbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 8px 0 28px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sort {
+    flex: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--surface);
+    color: var(--ink); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  }
+  .sort:hover { border-color: var(--accent); color: var(--accent); }
+  .sort .arrow { font-size: 15px; line-height: 1; }
   .filters button {
     border: 1px solid transparent; background: var(--chip); color: var(--ink); font: inherit; font-size: 14px;
     padding: 7px 14px; border-radius: 999px; cursor: pointer;
@@ -106,7 +113,8 @@
   .body p { margin: 0; color: var(--muted); font-size: 15px; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; }
   .tags span { font-size: 12px; background: var(--chip); padding: 2px 9px; border-radius: 999px; color: var(--muted); }
-  .actions { display: flex; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .actions { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .added { margin-left: auto; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .btn {
     text-decoration: none; font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 10px;
     border: 1px solid var(--line);
@@ -138,6 +146,7 @@
     .wrap { padding: 0 16px; }
     header { padding-top: 28px; }
     .grid { grid-template-columns: 1fr; }
+    .toolbar { flex-direction: column-reverse; }
   }
   @media (prefers-reduced-motion: reduce) {
     .card, .shot img { transition: none; }
@@ -185,7 +194,10 @@
 </header>
 
 <main class="wrap">
-  <nav class="filters" id="filters" aria-label="Filter"></nav>
+  <div class="toolbar">
+    <nav class="filters" id="filters" aria-label="Filter"></nav>
+    <button type="button" class="sort" id="sort"></button>
+  </div>
   <section class="grid" id="grid" aria-live="polite"></section>
   <section id="videos-section">
     <div class="section-head">
@@ -214,6 +226,7 @@ const T = {
     lede: 'Oyunlar, enstrümanlar, simülasyonlar ve oyuncaklar. Hepsi kurulum gerektirmeden tarayıcıda açılır.',
     footer: 'Kaynak kodlarının tamamı',
     open: 'Aç', source: 'Kaynak', all: 'Hepsi', new: 'Yeni', videos: 'Antrasit Band AI Müzik Klipleri', clips: 'Müzik klipleri',
+    added: 'Eklendi', newest: 'Yeniden eskiye', oldest: 'Eskiden yeniye', sortTitle: 'Eklenme tarihine göre sırayı çevir',
     tags: { game: 'Oyun', music: 'Müzik', sim: 'Simülasyon', art: 'Görsel', '4d': '4 boyut', map: 'Harita', tool: 'Araç', other: 'Diğer' }
   },
   en: {
@@ -221,6 +234,7 @@ const T = {
     lede: 'Games, instruments, simulations and toys. Each one opens straight in the browser, nothing to install.',
     footer: 'All source code is on',
     open: 'Open', source: 'Source', all: 'All', new: 'New', videos: 'Antrasit Band AI Music Videos', clips: 'Music videos',
+    added: 'Added', newest: 'Newest first', oldest: 'Oldest first', sortTitle: 'Reverse the order by date added',
     tags: { game: 'Game', music: 'Music', sim: 'Simulation', art: 'Visual', '4d': '4D', map: 'Map', tool: 'Tool', other: 'Other' }
   }
 };
@@ -230,6 +244,9 @@ let lang = 'en';
 try { lang = localStorage.getItem('lang') || 'en'; } catch (e) {}
 if (!T[lang]) lang = 'en';
 let filter = 'all';
+// Newest first by default; a reversed order is remembered like the language.
+let order = 'desc';
+try { if (localStorage.getItem('order') === 'asc') order = 'asc'; } catch (e) {}
 let projects = [];
 let videos = [];
 
@@ -241,6 +258,22 @@ const el = (tag, attrs = {}, ...kids) => {
   for (const k of kids) if (k != null) n.append(k);
   return n;
 };
+
+// Dates are YYYY-MM-DD; shown as e.g. "17 Ara 2026" / "Dec 17, 2026".
+function fmtDate(d) {
+  if (!d) return '';
+  const [y, m, day] = d.split('-').map(Number);
+  return new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-US', { day: 'numeric', month: 'short', year: 'numeric' })
+    .format(new Date(y, m - 1, day));
+}
+
+// Newest first (same-day entries keep their order in projects.json); "asc" is the exact reverse.
+function sorted(list) {
+  const out = list.map((p, i) => [p, i])
+    .sort((a, b) => (b[0].added || '').localeCompare(a[0].added || '') || a[1] - b[1])
+    .map(x => x[0]);
+  return order === 'asc' ? out.reverse() : out;
+}
 
 function card(p) {
   const t = T[lang];
@@ -256,7 +289,8 @@ function card(p) {
       el('p', {}, p[lang] || p.tr || p.en || ''),
       el('div', { class: 'actions' },
         el('a', { class: 'btn primary', href: url }, `${t.open} ↗`),
-        el('a', { class: 'btn', href: `https://github.com/${OWNER}/${p.repo}` }, t.source))));
+        el('a', { class: 'btn', href: `https://github.com/${OWNER}/${p.repo}` }, t.source),
+        p.added ? el('time', { class: 'added', datetime: p.added, title: `${t.added}: ${fmtDate(p.added)}` }, fmtDate(p.added)) : null)));
 }
 
 function videoCard(v) {
@@ -285,7 +319,14 @@ function render() {
     el('button', { type: 'button', 'aria-pressed': String(filter === g), 'data-f': g },
       label(g), el('span', { class: 'n' }, counts[g]))));
 
-  const shown = filter === 'clips' ? [] : projects.filter(p => filter === 'all' || p.tags.includes(filter));
+  const sortBtn = document.getElementById('sort');
+  sortBtn.hidden = filter === 'clips';
+  sortBtn.title = t.sortTitle;
+  sortBtn.setAttribute('aria-label', `${t.sortTitle} (${order === 'desc' ? t.newest : t.oldest})`);
+  sortBtn.replaceChildren(el('span', { class: 'arrow', 'aria-hidden': 'true' }, order === 'desc' ? '↓' : '↑'),
+    order === 'desc' ? t.newest : t.oldest);
+
+  const shown = filter === 'clips' ? [] : sorted(projects.filter(p => filter === 'all' || p.tags.includes(filter)));
   const grid = document.getElementById('grid');
   grid.hidden = !shown.length;
   grid.replaceChildren(...shown.map(card));
@@ -297,15 +338,21 @@ document.getElementById('filters').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   filter = b.dataset.f; render();
 });
+document.getElementById('sort').addEventListener('click', () => {
+  order = order === 'desc' ? 'asc' : 'desc';
+  try { localStorage.setItem('order', order); } catch (e) {}
+  render();
+});
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
   lang = b.dataset.lang;
   try { localStorage.setItem('lang', lang); } catch (e) {}
   render();
 }));
 
-// Curated list first, in its own order (newest at the top of projects.json).
-// Any Pages repo that is not in the list yet shows up after it, marked New,
-// using its GitHub description and screenshot.png, until it is added to the list.
+// Every project in projects.json carries "added" (YYYY-MM-DD, the day it went on this page)
+// and the grid is sorted by it, newest first. Any Pages repo that is not in the list yet
+// also shows up, marked New, dated by the repo's creation day and using its GitHub
+// description and screenshot.png, until it is added to the list.
 async function load() {
   try {
     const list = await (await fetch('projects.json')).json();
@@ -327,6 +374,7 @@ async function load() {
         tags: ['other'],
         tr: r.description, en: r.description,
         thumb: `${SITE}/${r.name}/screenshot.png`,
+        added: (r.created_at || '').slice(0, 10),
         auto: true
       }));
     if (extra.length) { projects = [...projects, ...extra]; render(); }
