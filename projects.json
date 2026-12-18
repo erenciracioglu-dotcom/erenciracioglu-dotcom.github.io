@@ -1,5 +1,13 @@
 [
   {
+    "repo": "3d-modeller",
+    "title": "3D Modeller",
+    "tags": ["art"],
+    "added": "2026-12-18",
+    "en": "Photoreal real-time 3D camera models you can rotate and zoom: Nikon D7100 with 18-140mm, Nikon D50 with 50mm f/1.4D, and the ORVIK OV-6. Switch between them from the top bar.",
+    "tr": "Döndürüp yakınlaştırabileceğin gerçek zamanlı, fotogerçekçi 3B fotoğraf makinesi modelleri: 18-140mm'li Nikon D7100, 50mm f/1.4D'li Nikon D50 ve ORVIK OV-6. Üst çubuktan aralarında geçiş yap."
+  },
+  {
     "repo": "chess-wood-stone-glass",
     "title": "Chess in Wood, Stone & Glass",
     "tags": ["game", "sim"],
