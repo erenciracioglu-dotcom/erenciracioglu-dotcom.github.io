@@ -1,5 +1,13 @@
 [
   {
+    "repo": "chess-wood-stone-glass",
+    "title": "Chess in Wood, Stone & Glass",
+    "tags": ["game", "sim"],
+    "added": "2026-12-18",
+    "en": "Photoreal 3D chess in three sets: honey maple and walnut, marble with brass, and frosted glass, each with its own chess clock. Play the computer at four strengths or a friend; captured pieces topple off the board, sounds follow the material, and a pause blurs the board. Plays in Turkish or English.",
+    "tr": "Üç takımla gerçekçi 3B satranç: bal rengi akçaağaç ve ceviz, pirinç süslü mermer, buzlu cam; her birinin kendi satranç saati var. Bilgisayara karşı dört seviyede ya da bir arkadaşınla oyna; alınan taşlar tahtadan devrilip düşer, sesler malzemeye göre değişir, duraklatınca tahta bulanıklaşır. Türkçe ya da İngilizce oynanır."
+  },
+  {
     "repo": "full-house-of-pain",
     "title": "Full House of Pain",
     "tags": ["game"],
