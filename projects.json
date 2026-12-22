@@ -1,5 +1,13 @@
 [
   {
+    "repo": "ten-pin-siege",
+    "title": "Ten-Pin Siege",
+    "tags": ["game"],
+    "added": "2026-12-22",
+    "en": "Bowling meets castle defence. Curve the ball after you let go, flatten an army of skittles that only knows one formation, and feed two balls to the machine to see what comes out: 66 fusions, six lands and six villains.",
+    "tr": "Bowling ile kale savunması bir arada. Topu attıktan sonra falso ver, bildiği tek düzen üçgen olan labut ordusunu devir, sonra iki topu makineye at ve ne çıkacağını gör: 66 birleşim, altı diyar, altı kötü karakter. Oyun İngilizce."
+  },
+  {
     "repo": "tavla-wood-stone-glass",
     "title": "Tavla in Wood, Stone & Glass",
     "tags": ["game", "sim"],
