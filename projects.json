@@ -1,5 +1,13 @@
 [
   {
+    "repo": "visual-styles",
+    "title": "100 Visual Styles",
+    "tags": ["art"],
+    "added": "2026-12-23",
+    "en": "A style sheet of 100 named looks for games and web projects, all rendered live in code: from photoreal and pixel art to stained glass and invented ones like Kintsugi Night. Give the repo link to your AI agent to add it as a skill.",
+    "tr": "Oyunlar ve web projeleri için 100 adlandırılmış görsel stil. Hepsi kodla canlı çiziliyor: fotogerçekçiden piksel sanatına, vitraydan Kintsugi Night gibi uydurulmuş olanlara. Repo linkini yapay zekâ ajanına ver, beceri olarak eklesin. Sayfa İngilizce."
+  },
+  {
     "repo": "ten-pin-siege",
     "title": "Ten-Pin Siege",
     "tags": ["game"],
