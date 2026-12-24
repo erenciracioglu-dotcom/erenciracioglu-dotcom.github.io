@@ -1,5 +1,13 @@
 [
   {
+    "repo": "downhill",
+    "title": "Downhill",
+    "tags": ["game"],
+    "added": "2026-12-25",
+    "en": "A first-person bike descent along a thin ridge, inside an endless lattice of upside-down cities. Backflip off the lips, drift the corners, ride through mystery gates and watch the light change from midday to night. Also plays in Turkish.",
+    "tr": "Baş aşağı şehirlerden örülü sonsuz bir kafesin içinde, ince bir sırtın üstünden bisikletle aşağı iniş. Tümseklerden takla at, virajlarda drift yap, gizemli kapılardan geç; indikçe öğle güneşi geceye dönsün. Oyun Türkçe de oynanır."
+  },
+  {
     "repo": "troya-zaman-makinesi",
     "title": "Troya Zaman Makinesi",
     "tags": ["sim", "art"],
