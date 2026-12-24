@@ -1,5 +1,13 @@
 [
   {
+    "repo": "troya-zaman-makinesi",
+    "title": "Troya Zaman Makinesi",
+    "tags": ["sim", "art"],
+    "added": "2026-12-24",
+    "en": "Troy in your browser: one hill, five thousand years. Pull the time bar and walls rise, the city burns, a new one goes up on top. Walk the streets of any age, click a wall to see its source, and step inside the Troy Museum. With an eight-minute narrated tour, in Turkish and English.",
+    "tr": "Tarayıcıda gezilen Troya: aynı tepe, beş bin yıl. Zaman çubuğunu çek; surlar yükselsin, şehir yansın, üstüne yenisi kurulsun. İstediğin çağın sokaklarında yürü, bir duvara tıklayıp kaynağını gör, Troya Müzesi'nin içini gez. Sekiz dakikalık anlatımlı turuyla, Türkçe ve İngilizce."
+  },
+  {
     "repo": "until-morning",
     "title": "Until Morning",
     "tags": ["game"],
