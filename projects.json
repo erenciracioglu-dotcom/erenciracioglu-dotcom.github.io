@@ -1,5 +1,13 @@
 [
   {
+    "repo": "until-morning",
+    "title": "Until Morning",
+    "tags": ["game"],
+    "added": "2026-12-24",
+    "en": "The stars have forgotten who they were, and you have one night to remind them. Swing from star to star on a golden thread, wake constellations as giant beasts and ride them to the next land. All picture and sound is made by code.",
+    "tr": "Yıldızlar kim olduklarını unuttu, hatırlatmak için tek bir gecen var. Altın bir iplikle yıldızdan yıldıza sallan, takımyıldızları dev hayvanlar olarak uyandır ve sırtlarında bir sonraki diyara geç. Görüntü ve sesin tamamı kodla üretiliyor. Oyun Türkçe de oynanır."
+  },
+  {
     "repo": "visual-styles",
     "title": "100 Visual Styles",
     "tags": ["art"],
