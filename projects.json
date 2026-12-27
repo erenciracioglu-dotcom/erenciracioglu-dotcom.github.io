@@ -4,8 +4,8 @@
     "title": "Gri Dünya",
     "tags": ["map", "sim"],
     "added": "2026-12-27",
-    "en": "A real 3D map of the whole world that starts out grey. Give your AI agent the address, name a town, and it colours the place in from open data with your name on it. Fly, walk or drive around Çanakkale, Lapseki and Biga, the first coloured area. Also in Turkish.",
-    "tr": "Bütün dünyanın gerçek 3B haritası, ama gri başlıyor. Adresi yapay zekâ ajanına verip bir yer söylüyorsun; orayı açık verilerden renklendiriyor, altına adın yazılıyor. İlk renklenen yerler olan Çanakkale, Lapseki ve Biga civarında uç, yürü ya da arabayla gez."
+    "en": "A real 3D map of the whole world that starts out grey. Give your AI agent the address, name a town, and it colours the place in from open data with your name on it. Fly, walk or drive around the south of the Marmara Sea, the first coloured area. Also in Turkish.",
+    "tr": "Bütün dünyanın gerçek 3B haritası, ama gri başlıyor. Adresi yapay zekâ ajanına verip bir yer söylüyorsun; orayı açık verilerden renklendiriyor, altına adın yazılıyor. İlk renklenen yer olan Güney Marmara'da, Keşan'dan İznik'e, uç, yürü ya da arabayla gez."
   },
   {
     "repo": "downhill",
