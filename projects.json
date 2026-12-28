@@ -1,5 +1,13 @@
 [
   {
+    "repo": "parsomen-deniz",
+    "title": "Parşömen Deniz",
+    "tags": ["art", "map", "sim"],
+    "added": "2026-12-28",
+    "en": "Sail into the 1513 Piri Reis map. The ink stirs, the sea swells, the coasts unfold like paper and the parchment curls up into the sky. Meet Saint Brendan's whale, parrots that drip their colours into the water, and the torn edge where the map ends. Everything is drawn in code. Also in Turkish.",
+    "tr": "1513 tarihli Piri Reis haritasının içine yelken aç. Mürekkep kıpırdıyor, deniz kabarıyor, kıyılar kâğıt gibi açılıyor, parşömen kıvrılıp gökyüzü oluyor. Yolda Aziz Brendan'ın balinası, renkleri suya damlayan papağanlar ve haritanın bittiği yırtık kenar var. Her şey kodla çizildi."
+  },
+  {
     "repo": "gri-dunya",
     "title": "Gri Dünya",
     "tags": ["map", "sim"],
