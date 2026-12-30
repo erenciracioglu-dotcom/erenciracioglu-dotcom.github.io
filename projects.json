@@ -1,5 +1,13 @@
 [
   {
+    "repo": "patpat",
+    "title": "Patpat",
+    "tags": ["music", "tool"],
+    "added": "2026-12-30",
+    "en": "Whatever you hit becomes a drum. Point your webcam at the sofa, place the kit on the picture, teach each spot with six hits and play. Three kits, 198 sounds made entirely in code. The interface is in Turkish.",
+    "tr": "Neye vurursan o davul olur. Kamerayı koltuğa çevir, davulları yastıklara yerleştir, altışar vuruşla öğret ve çal. Üç set, tamamı kodla üretilmiş 198 ses."
+  },
+  {
     "repo": "halaybasi",
     "title": "Halaybaşı",
     "tags": ["game", "music"],
