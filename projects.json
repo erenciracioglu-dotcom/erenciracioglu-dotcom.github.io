@@ -1,5 +1,13 @@
 [
   {
+    "repo": "agsaz",
+    "title": "Ağsaz",
+    "tags": ["music", "art"],
+    "added": "2027-01-01",
+    "en": "A dew-covered spider web where every thread is a tuned string. Pluck it, bow it, pull a knot and bend the whole web, or let the wind play. Weave your own, hang beads, call the spider, and let a firefly learn your hand and loop it back. Every sound is computed, no samples. The interface is in Turkish.",
+    "tr": "Çiy düşmüş bir örümcek ağı, ama her ipi akortlu bir tel. Dokun, yayla sürt, düğümü çekip bütün ağı bük ya da rüzgâra bırak. Kendi ağını ör, örümceği çağır, ateşböceğine elini ezberlet. Yedi makam, sıfır ses kaydı."
+  },
+  {
     "repo": "patpat",
     "title": "Patpat",
     "tags": ["music", "tool"],
